@@ -1,0 +1,7 @@
+C:\Users\HP\source\repos\Vowel Replacer\bin\Debug\Vowel Replacer.exe.config
+C:\Users\HP\source\repos\Vowel Replacer\bin\Debug\Vowel Replacer.exe
+C:\Users\HP\source\repos\Vowel Replacer\bin\Debug\Vowel Replacer.pdb
+C:\Users\HP\source\repos\Vowel Replacer\obj\Debug\Vowel Replacer.csproj.AssemblyReference.cache
+C:\Users\HP\source\repos\Vowel Replacer\obj\Debug\Vowel Replacer.csproj.CoreCompileInputs.cache
+C:\Users\HP\source\repos\Vowel Replacer\obj\Debug\Vowel Replacer.exe
+C:\Users\HP\source\repos\Vowel Replacer\obj\Debug\Vowel Replacer.pdb
